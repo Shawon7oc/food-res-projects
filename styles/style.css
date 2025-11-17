@@ -1,0 +1,240 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+}
+.btn-continer {
+  text-align: center;
+}
+.btn {
+  padding: 21px 32px 21px 32px;
+  color: rgba(255, 255, 255, 1);
+  font-family: Work Sans;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 23px;
+  letter-spacing: 0%;
+  text-align: center;
+  border-radius: 8px;
+  background: #52c303;
+  border: none;
+  cursor: pointer;
+}
+
+#hero {
+  background: linear-gradient(0deg, rgba(9, 9, 9, 1), rgba(16, 16, 16, 0) 100%),
+    url("../assets/hero-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 919px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#hero .hero-content {
+  width: 1023px;
+}
+#hero .hero-content .subtitle {
+  opacity: 0.8;
+  color: rgba(255, 255, 255, 1);
+  font-family: Work Sans;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 38px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-bottom: 16px;
+}
+#hero .hero-content .title {
+  color: rgba(255, 255, 255, 1);
+  font-family: Work Sans;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 80px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-bottom: 24px;
+}
+#hero .hero-content .description {
+  opacity: 0.7;
+  color: rgba(255, 255, 255, 1);
+  font-family: Work Sans;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-bottom: 32px;
+}
+#cex-box {
+  width: 1320px;
+  margin: 165px auto;
+}
+#cex-box .title {
+  color: rgba(16, 16, 16, 1);
+  font-family: Work Sans;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 64px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+#cex-box .subtitle {
+  opacity: 0.6;
+  color: rgba(16, 16, 16, 1);
+  font-family: Work Sans;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.card-container {
+  margin-top: 48px;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+.card {
+  max-width: 424px;
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+  justify-content: center;
+  align-items: center;
+}
+.card .imge-box {
+  width: 424px;
+}
+.card .imge-box img {
+  width: 100%;
+}
+.card .shop {
+  border-radius: 8px;
+  background: rgba(82, 195, 3, 0.15);
+  padding: 14px 32px 14px 32px;
+  color: rgba(16, 16, 16, 1);
+  font-family: Work Sans;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 28px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.card h1 {
+  color: rgba(16, 16, 16, 1);
+  font-family: Work Sans;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 47px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.card p {
+  opacity: 0.7;
+  color: rgba(16, 16, 16, 1);
+  font-family: Work Sans;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+#new-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32;
+}
+#new-box .food img {
+  width: 960px;
+}
+#new-box .subtitle {
+  color: rgba(16, 16, 16, 1);
+  font-family: Work Sans;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 64px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+#new-box .title {
+  opacity: 0.6;
+  color: rgba(16, 16, 16, 1);
+  font-family: Work Sans;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: 24px;
+}
+#new-box .follow {
+  opacity: 0.7;
+  color: rgba(16, 16, 16, 1);
+  font-family: Work Sans;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 0%;
+  text-align: center;
+  padding: 30px 10px 30px 10px;
+  margin-top: 48px;
+  box-sizing: border-box;
+  border-bottom: solid rgba(16, 16, 16, 0.2);
+  border-top: solid rgba(16, 16, 16, 0.2);
+}
+#new-box .s-media {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  margin-top: 32px;
+}
+#dowen {
+  background: url("../assets/social-bg.png");
+  justify-content: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#dowen .subtitle {
+  color: rgba(16, 16, 16, 1);
+  font-family: Work Sans;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 64px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+#dowen .title {
+  opacity: 0.6;
+  color: rgba(16, 16, 16, 1);
+  font-family: Work Sans;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: 24px;
+}
+#dowen .follow {
+  opacity: 0.7;
+  color: rgba(16, 16, 16, 1);
+  font-family: Work Sans;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 0%;
+  text-align: center;
+  padding: 30px 10px 30px 10px;
+  margin-top: 48px;
+  box-sizing: border-box;
+  border-bottom: solid rgba(16, 16, 16, 0.2);
+  border-top: solid rgba(16, 16, 16, 0.2);
+}
+#dowen .s-media {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  margin-top: 32px;
+}
+#dowen .ti-sub-smedia {
+  padding: 136px 551px;
+}
